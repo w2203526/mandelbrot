@@ -1,4 +1,4 @@
-//PROJECT BY: Jason North and Kevin Chow
+// PROJECT BY: Jason North and Kevin Chow
 
 // Include important C++ libraries here
 #include <SFML/Graphics.hpp>
@@ -10,7 +10,7 @@
 
 #include "ComplexPlane.h"
 
-//Make the code easier to type with "using namespace"
+// Make the code easier to type with "using namespace"
 using namespace sf;
 using namespace std;
 
